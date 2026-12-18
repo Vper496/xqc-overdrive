@@ -1,10 +1,9 @@
-<p align="center">
-  <img src="assets/intro.gif" width="100%" alt="XQC Overdrive — Swarm it. Zerg it. Full 20-second trailer.">
-</p>
-
-<p align="center">
-  <img src="assets/logo.svg" alt="XQC Overdrive" width="72">
-</p>
+<table>
+  <tr>
+    <td width="30%" align="center" valign="middle"><img src="assets/logo.svg" width="100%" alt="XQC Overdrive logo"></td>
+    <td width="70%" align="center" valign="middle"><img src="assets/intro.gif" width="100%" alt="Swarm it. Zerg it. Full 20-second trailer."></td>
+  </tr>
+</table>
 
 <h1 align="center">XQC Overdrive</h1>
 
