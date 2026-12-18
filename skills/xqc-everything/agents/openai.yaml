@@ -1,0 +1,4 @@
+interface:
+  display_name: "XQC Everything · 全给我上"
+  short_description: "根据当前上下文选取专业方法，主动补足细节并验证实际效果"
+  default_prompt: "用 $xqc-everything 接着做，根据上下文判断哪里值得深入，把当前任务做到最好。"
