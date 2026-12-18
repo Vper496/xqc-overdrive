@@ -1,4 +1,4 @@
 interface:
-  display_name: "XQC Everything"
-  short_description: "Choose expert techniques that fit the task and verify the result"
-  default_prompt: "Use $xqc-everything to take this task further, check the result and improve the weakest part."
+  display_name: "XQC Everything · Zerg it"
+  short_description: "Map specialist terms and techniques for the task at hand"
+  default_prompt: "Use $xqc-everything to Zerg it. List the specialist terms that fit this project, grouped by purpose."

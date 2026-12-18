@@ -1,38 +1,54 @@
-<p align="center"><a href="https://github.com/Vper496/xqc-overdrive/releases/download/v1.1.0/XQC-Overdrive-EN.mp4"><img src="assets/intro.gif" width="800" alt="XQC Overdrive · Search wider. Test what works."></a></p>
+<p align="center">
+  <img src="assets/intro.gif" width="100%" alt="XQC Overdrive — Swarm it. Zerg it. Full 20-second trailer.">
+</p>
 
-# XQC Overdrive
+<p align="center">
+  <img src="assets/logo.svg" alt="XQC Overdrive" width="72">
+</p>
 
-[中文](README.zh-CN.md) · [24-second demo](https://github.com/Vper496/xqc-overdrive/releases/download/v1.1.0/XQC-Overdrive-EN.mp4) · [Get both skills](https://github.com/Vper496/xqc-overdrive/releases/download/v1.1.0/xqc-overdrive-skills.zip)
+<h1 align="center">XQC Overdrive</h1>
 
-**When does a robot foot touch the ground? Ask an audio engineer.** A footstrike and a drum hit both have an onset. Searching for that mechanism leads to code you might miss by searching for robots alone.
+<p align="center">
+  <a href="https://github.com/Vper496/xqc-overdrive/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Vper496/xqc-overdrive?style=for-the-badge&amp;labelColor=17171e&amp;color=c8ff32"></a>
+  <a href="https://github.com/Vper496/xqc-overdrive/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Vper496/xqc-overdrive?style=for-the-badge&amp;labelColor=17171e&amp;color=ff5725"></a>
+  <a href="https://github.com/Vper496/xqc-overdrive/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Vper496/xqc-overdrive?style=for-the-badge&amp;labelColor=17171e&amp;color=c8ff32"></a>
+  <a href="https://github.com/Vper496/xqc-overdrive/blob/main/LICENSE"><img alt="MIT" src="https://img.shields.io/github/license/Vper496/xqc-overdrive?style=for-the-badge&amp;labelColor=17171e&amp;color=ff5725"></a>
+</p>
 
-* [**XQC Swarm GitHub**](skills/xqc-swarm-github/SKILL.md) turns a project bottleneck into cross-disciplinary searches. It tracks unique repository IDs, screens metadata and asks Codex to verify promising implementations at pinned commits. Full runs target 10,000 relevant unique public repositories and can consume substantial time and API quota. Set a smaller budget to start.
-* [**XQC Everything**](skills/xqc-everything/SKILL.md) infers what quality means for the current task, chooses specialist techniques and checks the result against the original goal. It works independently of Swarm.
+<p align="center"><a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip"><b>Install both</b></a>　·　<a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/XQC-Swarm-Zerg.mp4">Trailer with sound</a>　·　<a href="README.zh-CN.md">中文</a></p>
 
-Ask Codex to install both skills, then restart it. Both skills ship with English instructions and prompts.
+## 🟢 Swarm it.
+
+**Send Codex hunting through 10,000+ GitHub repos.** [XQC Swarm GitHub](skills/xqc-swarm-github/SKILL.md) follows your problem into other fields, cuts duplicates and brings back a shortlist of ideas worth trying. Each pick comes with source links and a reason it fits your project.
+
+## 🟠 Zerg it.
+
+**Get the words you didn’t know to search for.** [XQC Everything](skills/xqc-everything/SKILL.md) reads the room and floods you with the specialist terms, techniques and acronyms that fit your task. It groups them by purpose and flags the ones worth learning first.
+
+## Get both skills
+
+Paste this into Codex, then restart it.
 
 ```text
-Use $skill-installer to install skills/xqc-everything and skills/xqc-swarm-github from Vper496/xqc-overdrive at v1.1.0.
+Use $skill-installer to install skills/xqc-swarm-github and skills/xqc-everything from Vper496/xqc-overdrive at v1.2.0.
 ```
 
-Try this in a project:
+Or unzip the [skill pack](https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip) into `~/.codex/skills/`. Say **Swarm it** or **Zerg it** in your project.
 
-```text
-$xqc-swarm-github Take one recurring failure. Search one page each in two unrelated fields. Show a pinned source and where the analogy breaks.
-$xqc-everything Test the idea against the current baseline in isolation. Keep the original intact. Show the trade-off.
-```
+<details>
+<summary>What counts toward 10,000?</summary>
 
-## Reproduce the example
+A full run targets at least 10,000 unique public repositories with relevant metadata. Swarm reports source inspections separately. Set a smaller budget whenever you like. The included resumable collector needs Python 3.10+ and an authenticated GitHub CLI. Rate limits can interrupt a run. Zerg works on its own.
 
-Python 3.10+. Search requires an authenticated GitHub CLI. Review search plans and regular expressions before running them. Keep private information out of queries.
+</details>
 
-```sh
-python skills/xqc-swarm-github/scripts/swarm.py runs/onset --plan demo/plan.json
-python demo/contact.py
-```
+<details>
+<summary>★ Star history</summary>
 
-Two one-page searches yielded [85 hits and 74 unique IDs](demo/hits.tsv). Search ranking changes. Reuse the run directory to resume or use a fresh one to refresh.
+<a href="https://www.star-history.com/#Vper496/xqc-overdrive&amp;Date"><img src="https://api.star-history.com/svg?repos=Vper496/xqc-overdrive&amp;type=Date" width="100%" alt="Star history for XQC Overdrive"></a>
 
-A [music onset detector](https://github.com/jesse-scam/algorithmic-beat-mapping-unity/blob/3c50c75e4d39bd6d1e68be7fedf22cf7a9ef8d3e/Assets/Lib/Internal/SpectralFluxAnalyzer.cs#L56-L112) inspired a causal rolling threshold. The offline example uses ten synthetic traces with a deliberate step in the noise floor. The fixed threshold caught 40 of 80 pulses with zero false alarms. The rolling threshold caught all 80 but also fired on ten baseline changes. No hardware measurements or general performance claims.
+</details>
 
-Independent community project. No affiliation with or endorsement by xQc, OpenAI or GitHub. MIT licensed.
+---
+
+MIT · Independent community project. Unaffiliated with xQc, OpenAI or GitHub.

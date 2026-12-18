@@ -1,6 +1,6 @@
 ---
 name: xqc-swarm-github
-description: Use for XQC Swarm, cross-disciplinary GitHub discovery or large-scale repository research aimed at improving a project. Search public repositories, deduplicate, inspect pinned source and test transferable techniques. Skip routine library lookups and single-repository questions.
+description: Use for "Swarm it", XQC Swarm, cross-disciplinary GitHub discovery or large-scale repository research aimed at improving a project. Search public repositories, deduplicate, inspect pinned source and test transferable techniques. Skip routine library lookups and single-repository questions.
 ---
 
 # XQC Swarm GitHub
