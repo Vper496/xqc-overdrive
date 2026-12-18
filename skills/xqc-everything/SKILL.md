@@ -1,14 +1,14 @@
 ---
 name: xqc-everything
-description: XQC Everything。用户点名本技能、说“全给我上”“拉满”或要求极致打磨时，从当前上下文判断要深入的对象、专业方法和验收标准。普通的数量要求不触发。
+description: Use when the user invokes Everything, asks to go all out, or wants expert-level polish on the current task. Infer relevant methods and quality criteria from context. Ordinary requests for all items in a list do not trigger it.
 ---
 
-# 全给我上
+# XQC Everything
 
-用户只说“开 Everything”也能接着做。结合最近的对话、用户指向的材料、当前项目和已有成果，弄清这一步要解决什么、交付给谁、什么结果最重要。优先采用用户最新的纠正和限定。上下文足够就直接行动，只有不同理解会明显改变结果且无法判断时才问。
+A user can simply say "Everything." Pick up the active task from the conversation, selected materials, current project and existing work. Identify who will use the result and what matters most to them. Give recent corrections and explicit limits priority. Ask only if competing interpretations would materially change the outcome and context cannot resolve them.
 
-根据这个具体目标，现场推导内行会关注的细节、常被忽略的难点和判断好坏的办法。沿关键环节深入，主动查证陌生方法，按需选用相应技能和工具。跨领域方法能解决具体问题就用。任务或阶段变化时重新判断，不沿用上一步的技术清单。
+Work out what a specialist would notice in this particular situation. Find the easy-to-miss details, the bottleneck that limits quality, and a way to tell whether it improves. Check unfamiliar techniques against reliable sources. Choose tools and specialist skills as needed. Borrow ideas from another field when they solve a concrete problem. Reconsider your choices when the task changes.
 
-把合适的方法用到用户要的结果里。互补的组合使用，互斥的按实际效果取舍。保持原任务的交付形式、范围、预算和授权。用户只要解释或评估时，就把解释或评估做透。
+Apply compatible techniques together. Compare competing approaches on the same criteria. Preserve the requested format, scope, budget and permissions. If the user wants an explanation or evaluation, go deep on that deliverable without making unrelated changes.
 
-站在使用者的角度检查结果，找出最大的差距，改进后用同一标准复验。还有值得解决的问题就继续，直到达标、没有明显收益或遇到具体限制。交付时直接给结果，简要说明关键依据和仍未验证的部分。
+Experience the first result as its intended user would. Identify the most consequential gap, address its cause, then repeat the same check. Protect what already worked. Continue while there is a meaningful improvement to make. Stop when the goal is met, further changes show no discernible benefit, or a specific constraint blocks progress. Lead with the result and briefly report evidence, trade-offs and anything still unverified.

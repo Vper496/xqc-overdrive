@@ -1,4 +1,4 @@
 interface:
-  display_name: "XQC Swarm GitHub · 蜂巢搜索"
-  short_description: "从当前项目跨学科搜索至少一万个 GitHub 仓库，筛选并验证可迁移方法"
-  default_prompt: "用 $xqc-swarm-github 从当前项目出发，跨领域搜一万个仓库，把最值得借鉴的方法落到项目里。"
+  display_name: "XQC Swarm GitHub"
+  short_description: "Search across disciplines and test ideas from GitHub projects"
+  default_prompt: "Use $xqc-swarm-github to explore 10,000 relevant public repositories and test the strongest transferable idea."
