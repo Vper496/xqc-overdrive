@@ -14,7 +14,7 @@
   <a href="https://github.com/Vper496/xqc-overdrive/blob/main/LICENSE"><img alt="MIT" src="https://img.shields.io/github/license/Vper496/xqc-overdrive?style=for-the-badge&amp;labelColor=17171e&amp;color=ff5725"></a>
 </p>
 
-<p align="center"><a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip"><b>Install both</b></a>　·　<a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/XQC-Swarm-Zerg.mp4">Trailer with sound</a>　·　<a href="README.zh-CN.md">中文</a></p>
+<p align="center"><a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip"><b>Get all three</b></a>　·　<a href="https://github.com/Vper496/xqc-overdrive/releases/download/v1.2.0/XQC-Swarm-Zerg.mp4">Swarm + Zerg trailer with sound</a>　·　<a href="README.zh-CN.md">中文</a></p>
 
 ## 🟢 Swarm it.
 
@@ -24,15 +24,19 @@
 
 **Get the words you didn’t know to search for.** [XQC Everything](skills/xqc-everything/SKILL.md) reads the room and floods you with the specialist terms, techniques and acronyms that fit your task. It groups them by purpose and flags the ones worth learning first.
 
-## Get both skills
+## 🟣 Leave the mic on.
+
+**One sentence in. A whole voice prompt out.** [XQC Translater](skills/xqc-translater/SKILL.md) turns your idea into a running monologue. Halfway through a technical detail, you remember three more things you want, argue with yourself, then pick up the sentence you dropped two minutes ago.
+
+## Get all three skills
 
 Paste this into Codex, then restart it.
 
 ```text
-Use $skill-installer to install skills/xqc-swarm-github and skills/xqc-everything from Vper496/xqc-overdrive at v1.2.0.
+Use $skill-installer to install skills/xqc-swarm-github, skills/xqc-everything and skills/xqc-translater from Vper496/xqc-overdrive at v1.3.0.
 ```
 
-Or unzip the [skill pack](https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip) into `~/.codex/skills/`. Say **Swarm it** or **Zerg it** in your project.
+Or unzip the [skill pack](https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip) into `~/.codex/skills/`. Already have Swarm and Everything? Install only `skills/xqc-translater`.
 
 <details>
 <summary>What counts toward 10,000?</summary>

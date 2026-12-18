@@ -1,0 +1,4 @@
+interface:
+  display_name: "XQC Translater"
+  short_description: "Turn an ordinary sentence into a runaway voice prompt"
+  default_prompt: "Use $xqc-translater to rewrite my last message as one improvised voice prompt. Leave the mic on."

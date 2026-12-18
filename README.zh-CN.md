@@ -14,7 +14,7 @@
   <a href="https://github.com/Vper496/xqc-overdrive/blob/main/LICENSE"><img alt="MIT" src="https://img.shields.io/github/license/Vper496/xqc-overdrive?style=for-the-badge&amp;labelColor=17171e&amp;color=ff5725"></a>
 </p>
 
-<p align="center"><a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip"><b>下载双技能包</b></a>　·　<a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/XQC-Swarm-Zerg.mp4">有声宣传片</a>　·　<a href="README.md">English</a></p>
+<p align="center"><a href="https://github.com/Vper496/xqc-overdrive/releases/latest/download/xqc-overdrive-skills.zip"><b>下载三技能包</b></a>　·　<a href="https://github.com/Vper496/xqc-overdrive/releases/download/v1.2.0/XQC-Swarm-Zerg.mp4">Swarm + Zerg 有声宣传片</a>　·　<a href="README.md">English</a></p>
 
 ## 🟢 Swarm it.
 
@@ -24,12 +24,18 @@
 
 **一口气列出你想搜却叫不上名字的专业术语。** [XQC Everything](skills/xqc-everything/SKILL.md) 根据当前对话和项目，把相关术语、技术和缩写按用途分组，标出最值得先了解的那一批。
 
+## 🟣 Leave the mic on.
+
+**给它一句话，听它像忘了关语音输入一样讲下去。** [XQC Translater](skills/xqc-translater/SKILL.md) 把日常表达改成即兴长口述。一个技术细节说到一半，突然想起还有三个要求，跟自己争了半天，又接上两分钟前的那句话。
+
 ## 一起安装
 
-把下面这句发给 Codex，安装后重启。也可以直接解压双技能包到 `~/.codex/skills/`。
+已有前两个技能时，只需安装 `skills/xqc-translater`。
+
+把下面这句发给 Codex，安装后重启。也可以直接解压三技能包到 `~/.codex/skills/`。
 
 ```text
-用 $skill-installer 从 Vper496/xqc-overdrive 的 v1.2.0 安装 skills/xqc-swarm-github 和 skills/xqc-everything。
+用 $skill-installer 从 Vper496/xqc-overdrive 的 v1.3.0 安装 skills/xqc-swarm-github、skills/xqc-everything 和 skills/xqc-translater。
 ```
 
 <details>
